@@ -12,4 +12,4 @@ I'm a high school student with a deep interest in **digital signal processing, c
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-in development...
+probably drinking coffee right now..
