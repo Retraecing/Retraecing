@@ -1,6 +1,6 @@
 *Hi, I'm Sebastian!*
 
-I'm a high school student with a deep interest in **digital signal processing, computational audio, and music technology**.
+I'm a high school student with a deep interest in **digital signal processing, computational audio, and ML/Deep Learning**.
 
 **Languages & Tools**
 
